@@ -1,4 +1,4 @@
-## 𑣲 elle / eden 
+## 𑣲 eden 
 20 [any prns](https://pronouns.cc/@ripicit) catgender lesbian thing 
 
 syshost & fictive of [one](https://projectsekai.fandom.com/wiki/Akiyama_Mizuki) , [two](https://sonic.fandom.com/wiki/Amy_Rose) & others idc abt
